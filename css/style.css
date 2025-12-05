@@ -1,0 +1,321 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    /* FUNDO COM IMAGENS */
+    background-image: 
+        linear-gradient(rgba(245,245,245,0.92), rgba(245,245,245,0.92)),
+        url("https://png.pngtree.com/thumb_back/fh260/background/20230526/pngtree-an-old-bookcase-in-a-library-image_2642908.jpg"),
+        url("https://cnm.org.br/cms/images/stories/comunicacao_novo/educacao/05012016_livros_MRE.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ================= HEADER ================= */
+
+.main-header {
+    background-color: #0b1e3d;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ff8c00;
+}
+
+.main-header nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #f1f1f1;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.main-header nav a:hover {
+    color: #ff8c00;
+}
+
+.main-header nav a.logout {
+    color: #dc3545;
+}
+
+.main-header nav a.logout:hover {
+    color: #a71d2a;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: #ffffffee;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    flex-grow: 1;
+    backdrop-filter: blur(2px);
+}
+
+h1 {
+    color: #0b1e3d;
+    border-bottom: 2px solid #ff8c00;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* ================= BOTÕES ================= */
+
+.cta-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #0b1e3d;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #ff8c00;
+}
+
+/* ================= FORMULÁRIOS ================= */
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+}
+
+.form-container input[type="text"],
+.form-container input[type="password"],
+.form-container input[type="email"],
+.form-container input[type="number"],
+.form-container select {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-container button[type="submit"] {
+    padding: 0.75rem 1.5rem;
+    background-color: #0b1e3d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.form-container button[type="submit"]:hover {
+    background-color: #ff8c00;
+}
+
+/* ================= MENSAGENS ================= */
+
+.mensagem.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.mensagem.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+/* ================= GRID / CARDS ================= */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.product-card h3 {
+    margin-top: 0;
+    color: #0b1e3d;
+    border-bottom: 1px dashed #ff8c00;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.product-card p {
+    margin: 0.5rem 0;
+    line-height: 1.4;
+}
+
+/* ================= BOTÕES DE AÇÃO ================= */
+
+.product-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.product-actions a {
+    flex: 1;
+    text-align: center;
+    padding: 0.5rem;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: 0.2s ease;
+}
+
+.product-actions .btn-edit {
+    background-color: #073175;
+}
+
+.product-actions .btn-edit:hover {
+    background-color: #ff8c00;
+}
+
+.product-actions .btn-delete {
+    background-color: #dc3545;
+}
+
+.product-actions .btn-delete:hover {
+    background-color: #a71d2a;
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: block;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+    color: #0b1e3d;
+    margin-top: 0;
+    border-bottom: 1px solid #ff8c00;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+/* ================= BOTÃO LIMPAR ================= */
+
+.button-clean {
+    padding: 0.75rem 1.5rem;
+    background-color: #0b1e3d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.button-clean:hover {
+    background-color: #ff8c00;
+}
+
+.button-clean a {
+    text-decoration: none;
+    color: #fff;
+}
+select,
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+button {
+    width: 20%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    background-color: #0b1e3d;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+/* ================= FOOTER ================= */
+
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #0b1e3d;
+    color: #ffffffcc;
+    font-size: 0.9rem;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    
+}
+
